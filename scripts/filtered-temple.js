@@ -174,3 +174,9 @@ function displaySmallTemples() {
 }
 
 displayTemples(temples, "home");
+
+document.getElementById("home").addEventListener("click", displayAllTemples);
+document.getElementById("old").addEventListener("click", displayOldTemples);
+document.getElementById("new").addEventListener("click", displayNewTemples);
+document.getElementById("large").addEventListener("click", displayLargeTemples);
+document.getElementById("small").addEventListener("click", displaySmallTemples);
