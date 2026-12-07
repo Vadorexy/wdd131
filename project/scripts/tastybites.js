@@ -145,7 +145,7 @@ const menuData = [
 ];
 
 // Cart functionality
-let cart = JSON.parse(localStorage.getItem("tastybites-cart")) || [];
+let cart = JSON.parse(localStorage.getItem("Noble Palette-cart")) || [];
 
 // Initialize page
 document.addEventListener("DOMContentLoaded", () => {
@@ -313,7 +313,7 @@ function updateQuantity(itemId, change) {
 }
 
 function saveCart() {
-  localStorage.setItem("tastybites-cart", JSON.stringify(cart));
+  localStorage.setItem("Noble Palette-cart", JSON.stringify(cart));
 }
 
 function updateCartUI() {
