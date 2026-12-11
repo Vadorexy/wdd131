@@ -10,10 +10,10 @@ const currentYear = document.getElementById("currentyear");
 const menuData = [
   {
     id: 1,
-    name: "Grilled Salmon",
-    price: 22.99,
-    description: "Fresh Atlantic salmon with lemon herbs",
-    image: "images/grilled-salmon.webp",
+    name: "A Plateau from Jos",
+    price: 7800,
+    description: "Rice,fried yam,tomatos,spicy mayo with lemon herbs",
+    image: "images/salad-bowl6.webp",
     category: "main course",
     tags: ["main course"],
     todaysSpecial: true,
@@ -21,7 +21,7 @@ const menuData = [
   {
     id: 2,
     name: "Crispy Calamari",
-    price: 14.99,
+    price: 5200,
     description: "Fresh squid rings with marinara sauce and lemon aioli",
     image: "images/crispy-calamari.webp",
     category: "appetizer",
@@ -30,7 +30,7 @@ const menuData = [
   {
     id: 3,
     name: "Buffalo Wings",
-    price: 11.99,
+    price: 6500,
     description: "Spicy buffalo wings with blue cheese dip and celery sticks",
     image: "images/buffalo-wings.webp",
     category: "appetizer",
@@ -39,7 +39,7 @@ const menuData = [
   {
     id: 4,
     name: "Atlantic Grilled Salmon",
-    price: 24.99,
+    price: 8700,
     description:
       "Fresh salmon fillet with lemon herbs, roasted vegetables, and quinoa",
     image: "images/grilled-salmon.webp",
@@ -48,21 +48,21 @@ const menuData = [
   },
   {
     id: 5,
-    name: "Beef Tenderloin",
-    price: 32.99,
+    name: "Kurmi Market",
+    price: 6500,
     description:
-      "8oz prime cut with garlic mashed potatoes and red wine reduction",
-    image: "images/beef-tenderloin.webp",
+      "Rice, kale, sweet potato, red and white cabbage, avocado, beans and slow-cooked shrimps",
+    image: "images/salad-bowl2.webp",
     category: "main course",
     tags: ["main course"],
     featured: true,
   },
   {
     id: 6,
-    name: "Truffle Fettuccine",
-    price: 28.99,
-    description: "Homemade pasta with black truffle sauce and parmesan cheese",
-    image: "images/truffle-fettucine.webp",
+    name: "Oath Away",
+    price: 4200,
+    description: "Homemade oat, fresh yoghurt, cashew, banana and parmesan stawberry",
+    image: "images/oat-bowl.webp",
     category: "main course",
     tags: ["main course"],
     todaysSpecial: true,
@@ -70,7 +70,7 @@ const menuData = [
   {
     id: 7,
     name: "Seafood Risotto",
-    price: 26.99,
+    price: 8500,
     description: "Creamy risotto with prawns, scallops, and fresh herbs",
     image: "images/seafood-risoto.webp",
     category: "main course",
@@ -79,7 +79,7 @@ const menuData = [
   {
     id: 8,
     name: "New York Cheesecake",
-    price: 9.99,
+    price: 3000,
     description: "Creamy cheesecake with fresh berry compote",
     image: "images/newyork-cheesecake.webp",
     category: "dessert",
@@ -88,7 +88,7 @@ const menuData = [
   {
     id: 9,
     name: "Chocolate Lava Cake",
-    price: 12.99,
+    price: 5400,
     description: "Warm chocolate cake with molten center and vanilla ice cream",
     image: "images/chocolate-cake-lava.webp",
     category: "dessert",
@@ -98,16 +98,16 @@ const menuData = [
   {
     id: 10,
     name: "Mediterranean Bowl",
-    price: 22.99,
+    price: 7500,
     description: "Quinoa, roasted vegetables, hummus, and tahini dressing",
-    image: "images/seafood-risoto.webp",
+    image: "images/salad-bowl3.webp",
     category: "main course",
     tags: ["main course"],
   },
   {
     id: 11,
     name: "Fresh Juices",
-    price: 5.99,
+    price: 2500,
     description: "Orange, apple, or mixed berry fresh-squeezed juice",
     image: "images/fruit-juice.webp",
     category: "drink",
@@ -116,7 +116,7 @@ const menuData = [
   {
     id: 12,
     name: "Signature Cocktails",
-    price: 12.99,
+    price: 4000,
     description: "Ask your server for our seasonal cocktail selection",
     image: "images/signature-cocktails.webp",
     category: "drink",
@@ -125,7 +125,7 @@ const menuData = [
   {
     id: 13,
     name: "Duck Confit",
-    price: 29.99,
+    price: 8500,
     description: "Slow-cooked duck leg with cherry sauce and roasted potatoes",
     image: "images/duck-confit.webp",
     category: "main course",
@@ -135,9 +135,9 @@ const menuData = [
   {
     id: 14,
     name: "Vegetarian Delight",
-    price: 19.99,
-    description: "Grilled portobello mushroom with seasonal vegetables",
-    image: "images/grilled-salmon.webp",
+    price: 7200,
+    description: "Grilled portobello mushroom, slow-cooked beans, fried plantain with seasonal vegetables",
+    image: "images/SummerBowl.webp",
     category: "main course",
     tags: ["main course", "appetizer"],
     featured: true,
@@ -206,7 +206,7 @@ function createMenuItemHTML(item) {
             <div class="menu-item-content">
                 <div class="menu-item-header">
                     <h3>${item.name}</h3>
-                    <span class="menu-item-price">$${item.price.toFixed(
+                    <span class="menu-item-price">₦${item.price.toFixed(
                       2
                     )}</span>
                 </div>
